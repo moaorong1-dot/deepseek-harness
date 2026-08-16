@@ -2,7 +2,7 @@
 
 import type { Context } from '@deepseek-ai/cordis'
 import type { Agent, AgentOptions, AgentSetup } from '@deepseek-ai/dsh-agent'
-import type { Session, SessionEvent, SessionHeader, SessionId } from '@deepseek-ai/dsh-session'
+import type { SessionEvent, SessionHeader, SessionId } from '@deepseek-ai/dsh-session/types'
 import type {} from '@deepseek-ai/dsh-session-persistence'
 import { TypertLookupFailure } from '@deepseek-ai/dsh-typert-protocol'
 import type {} from '@deepseek-ai/dsh-typert-registry'
@@ -61,7 +61,7 @@ export class ApiRemoteSubagentSessionOwnership extends Error {
  */
 export function hasApiRemoteSubagentOwner(
   ctx: Context,
-  session: Pick<Session, 'header'>,
+  session: { header: SessionHeader },
   agent: Agent | undefined,
 ): boolean {
   if (session.header.origin === 'subagent') return true

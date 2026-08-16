@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-16-pip-browser-verify-type-relocation.md
+2026-08-16-pip-browser-verify-type-relocation.md: a4cf52a350e136f85f1fed3cbe94ad6ddfc83121
+2026-08-16-pip-browser-verify-type-relocation.zh.md: cfbcb100f16ecd4c3543335e04f1d396fb87a8cc

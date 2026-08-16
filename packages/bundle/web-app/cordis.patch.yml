@@ -241,6 +241,10 @@
     - id: ui-goal
       name: '@deepseek-ai/dsh-client-ui-goal'
 
+    # Execution checklist: ProgressCard in the input dock over the plan-progress projection.
+    - id: ui-update-plan
+      name: '@deepseek-ai/dsh-client-ui-update-plan'
+
     # Per-message feedback: Like/Dislike plus an optional note in the
     # assistant-message action strip, over the messageFeedback Remote.
     - id: ui-message-feedback
@@ -266,6 +270,9 @@
     # Plan control: the composer plan seat over the plan projection + /plan channel.
     - id: ui-plan
       name: '@deepseek-ai/dsh-client-ui-plan'
+
+    - id: ui-pip
+      name: '@deepseek-ai/dsh-client-ui-pip'
 
     - id: ui-user-questions
       name: '@deepseek-ai/dsh-client-ui-user-questions'

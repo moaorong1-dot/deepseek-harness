@@ -369,10 +369,23 @@
       config:
         allowParallelInProgress: true
 
+    # Execution-phase checklist maintenance; rejected while plan mode is active.
+    - id: tool-update-plan
+      name: '@deepseek-ai/dsh-tool-update-plan'
+
     # Persisted same-session goals reach the model and the slash menu here; the
     # domain, driver, and `/goal` command are above.
     - id: tool-goal
       name: '@deepseek-ai/dsh-tool-goal'
+
+    # Browser capability: the local provider drives a headless/local Chrome
+    # through the browser tool bridge, and the tool consumer exposes the
+    # model-facing browser_* tools. Loopback-only navigation is the default.
+    - id: browser
+      name: '@deepseek-ai/dsh-browser-local'
+
+    - id: tool-browser
+      name: '@deepseek-ai/dsh-tool-browser'
 
     # Fresh-agent Ralph iteration over a build-time-fixed script.
     - id: tool-ralph
